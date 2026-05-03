@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 1 - Cambiador de Color de Fondo</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Estilos específicos para el Ejercicio 1 */
+        body {
+            /* Usamos Flexbox para centrar nuestro botón como una diana perfecta */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh; /* Ocupa toda la altura de la pantalla */
+            margin: 0;
+            background-color: #f4f7f6; /* Color inicial */
+            transition: background-color 0.5s ease; /* ¡Magia! Esto hará que el cambio de color en JS sea suave */
+        }
+
+        .btn-cambiar {
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: white;
+            background-color: #2c3e50;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            transition: transform 0.1s, background-color 0.3s;
+        }
+
+        .btn-cambiar:hover {
+            background-color: #34495e;
+            transform: scale(1.05); /* Efecto de crecimiento al pasar el ratón */
+        }
+
+        .btn-cambiar:active {
+            transform: scale(0.95); /* Efecto de "pulsado" real */
+        }
+
+        .btn-volver {
+            margin-top: 30px;
+            text-decoration: none;
+            color: #2c3e50;
+            font-weight: bold;
+            padding: 10px 20px;
+            border: 2px solid #2c3e50;
+            border-radius: 5px;
+        }
+        
+        .btn-volver:hover {
+            background-color: #2c3e50;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <button id="btn-color" class="btn-cambiar">Cambiar color de fondo</button>
+    
+    <a href="../index.html" class="btn-volver">Volver al índice</a>
+
+    <script src="js-ejercicio1.js"></script>
+</body>
+</html>

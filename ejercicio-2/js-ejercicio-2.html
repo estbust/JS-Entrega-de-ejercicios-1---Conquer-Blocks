@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2 - Contador de Clics</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #ecf0f1;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        /* La "diana" donde se verá el número */
+        #contador {
+            font-size: 5rem;
+            font-weight: bold;
+            color: #3498db;
+            margin: 20px 0;
+            transition: transform 0.2s ease;
+        }
+
+        .buttons-gap {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: opacity 0.3s, transform 0.1s;
+        }
+
+        #btn-incrementar {
+            background-color: #27ae60;
+            color: white;
+        }
+
+        #btn-reiniciar {
+            background-color: #e74c3c;
+            color: white;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+        .btn:active {
+            transform: scale(0.95);
+        }
+
+        .btn-volver {
+            margin-top: 30px;
+            display: inline-block;
+            text-decoration: none;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Contador de Clics</h1>
+        
+        <p>¡Dale al botón para sumar!</p>
+        
+        <div id="contador">0</div>
+
+        <div class="buttons-gap">
+            <button id="btn-incrementar" class="btn">¡Clic!</button>
+            <button id="btn-reiniciar" class="btn">Reiniciar</button>
+        </div>
+
+        <a href="../index.html" class="btn-volver">← Volver al índice</a>
+    </div>
+
+    <script src="js-ejercicio2.js"></script>
+</body>
+</html>

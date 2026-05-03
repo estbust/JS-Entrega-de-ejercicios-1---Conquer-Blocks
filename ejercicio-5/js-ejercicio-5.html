@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 5 - Calculadora Sencilla</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { font-family: sans-serif; display: flex; flex-direction: column; align-items: center; margin-top: 50px; background-color: #f4f7f6; }
+        .calculadora { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); text-align: center; width: 320px; }
+        .inputs-group { display: flex; gap: 10px; margin-bottom: 20px; }
+        input[type="number"] { width: 100%; padding: 10px; border: 2px solid #bdc3c7; border-radius: 6px; font-size: 1rem; outline: none; }
+        input[type="number"]:focus { border-color: #3498db; }
+        .botones-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 20px; }
+        button { padding: 10px; font-size: 1.2rem; font-weight: bold; border: none; border-radius: 6px; cursor: pointer; color: white; transition: 0.2s; }
+        #btn-sumar { background-color: #2ecc71; }
+        #btn-restar { background-color: #e74c3c; }
+        #btn-multiplicar { background-color: #f1c40f; color: #333; }
+        #btn-dividir { background-color: #9b59b6; }
+        button:hover { opacity: 0.8; }
+        button:active { transform: scale(0.95); }
+        .resultado-box { background: #ecf0f1; padding: 15px; border-radius: 6px; min-height: 24px; font-weight: bold; color: #2c3e50; font-size: 1.2rem; }
+        .error { color: #e74c3c; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+    <div class="calculadora">
+        <h2>Calculadora</h2>
+        
+        <div class="inputs-group">
+            <input type="number" id="num1" placeholder="Número 1">
+            <input type="number" id="num2" placeholder="Número 2">
+        </div>
+
+        <div class="botones-grid">
+            <button id="btn-sumar">+</button>
+            <button id="btn-restar">-</button>
+            <button id="btn-multiplicar">x</button>
+            <button id="btn-dividir">÷</button>
+        </div>
+
+        <div id="resultado" class="resultado-box">Resultado: </div>
+    </div>
+    
+    <a href="../index.html" style="margin-top: 20px; text-decoration: none; color: #7f8c8d; font-weight: bold;">← Volver al índice</a>
+
+    <script src="js-ejercicio5.js"></script>
+</body>
+</html>

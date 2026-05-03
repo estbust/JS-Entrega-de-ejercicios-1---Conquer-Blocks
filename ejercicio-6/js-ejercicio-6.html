@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 6 - Temporizador con Inicio, Pausa y Reinicio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { font-family: sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; margin: 0; background-color: #2c3e50; color: white; }
+        .temporizador-container { background: #315374; padding: 40px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); text-align: center; }
+        .display-tiempo { font-size: 4rem; font-family: monospace; font-weight: bold; margin-bottom: 30px; letter-spacing: 5px; color: #f1c40f; }
+        .controles { display: flex; gap: 15px; justify-content: center; }
+        button { padding: 12px 25px; font-size: 1.1rem; font-weight: bold; border: none; border-radius: 8px; cursor: pointer; transition: 0.2s; color: white; }
+        #btn-iniciar { background-color: #2ecc71; }
+        #btn-pausar { background-color: #e67e22; }
+        #btn-reiniciar { background-color: #e74c3c; }
+        button:hover { opacity: 0.8; transform: translateY(-2px); }
+        button:active { transform: translateY(0); }
+        .btn-volver { margin-top: 30px; text-decoration: none; color: #bdc3c7; transition: color 0.3s; }
+        .btn-volver:hover { color: white; }
+    </style>
+</head>
+<body>
+
+    <div class="temporizador-container">
+        <h2>Temporizador</h2>
+        
+        <div id="display" class="display-tiempo">00:00:00</div>
+
+        <div class="controles">
+            <button id="btn-iniciar">Iniciar</button>
+            <button id="btn-pausar">Pausar</button>
+            <button id="btn-reiniciar">Reiniciar</button>
+        </div>
+    </div>
+
+    <a href="../index.html" class="btn-volver">← Volver al índice</a>
+
+    <script src="js-ejercicio6.js"></script>
+</body>
+</html>

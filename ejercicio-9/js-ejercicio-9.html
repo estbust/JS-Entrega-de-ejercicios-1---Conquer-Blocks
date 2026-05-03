@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 9 - Lista de Tareas con LocalStorage</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            padding-top: 50px; 
+            background: linear-gradient(to right, #f8b500, #fceabb); 
+            color: #333; 
+            margin: 0; 
+            min-height: 100vh; 
+        }
+        .diario-container { 
+            background: white; 
+            padding: 30px; 
+            border-radius: 12px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2); 
+            width: 100%; 
+            max-width: 450px; 
+        }
+        h2 { 
+            color: #d35400; 
+            margin-top: 0; 
+            text-align: center; 
+            text-transform: uppercase; 
+            letter-spacing: 2px; 
+            font-weight: 800; 
+        }
+        .input-group { 
+            display: flex; 
+            gap: 10px; 
+            margin-bottom: 25px; 
+        }
+        input[type="text"] { 
+            flex-grow: 1; 
+            padding: 12px; 
+            border: 2px solid #e67e22; 
+            border-radius: 6px; 
+            font-size: 1rem; 
+            outline: none; 
+            transition: 0.3s; 
+        }
+        input[type="text"]:focus { 
+            border-color: #d35400; 
+            box-shadow: 0 0 8px rgba(211, 84, 0, 0.3); 
+        }
+        button { 
+            padding: 12px 20px; 
+            font-size: 1rem; 
+            font-weight: bold; 
+            border: none; 
+            border-radius: 6px; 
+            cursor: pointer; 
+            background-color: #e67e22; 
+            color: white; 
+            transition: 0.3s; 
+        }
+        button:hover { 
+            background-color: #d35400; 
+            transform: translateY(-2px); 
+        }
+        ul { 
+            list-style-type: none; 
+            padding: 0; 
+            margin: 0; 
+        }
+        li { 
+            background: #fff3e0; 
+            padding: 15px; 
+            border-left: 5px solid #e67e22; 
+            margin-bottom: 10px; 
+            border-radius: 4px; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            font-weight: 500; 
+            animation: aparecer 0.3s ease-out; 
+        }
+        .btn-eliminar { 
+            background: #e74c3c; 
+            padding: 6px 12px; 
+            font-size: 0.8rem; 
+            margin-left: 10px; 
+        }
+        .btn-eliminar:hover { 
+            background: #c0392b; 
+        }
+        .checkbox-tarea { 
+            margin-right: 15px; 
+            transform: scale(1.2); 
+            cursor: pointer; 
+        }
+        @keyframes aparecer { 
+            from { opacity: 0; transform: translateX(-10px); } 
+            to { opacity: 1; transform: translateX(0); } 
+        }
+        .btn-volver { 
+            margin-top: 30px; 
+            text-decoration: none; 
+            color: #d35400; 
+            font-weight: bold; 
+            transition: color 0.3s; 
+        }
+        .btn-volver:hover { 
+            color: #873600; 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="diario-container">
+        <h2>Lista de Tareas</h2>
+        
+        <div class="input-group">
+            <input type="text" id="nueva-tarea" placeholder="Escribe tu tarea...">
+            <button id="btn-agregar">Añadir</button>
+        </div>
+
+        <ul id="lista-tareas">
+        </ul>
+    </div>
+
+    <a href="../index.html" class="btn-volver">← Volver al índice</a>
+
+    <script src="js-ejercicio9.js"></script>
+</body>
+</html>

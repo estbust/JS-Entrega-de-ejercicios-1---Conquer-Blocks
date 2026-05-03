@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 4 - Búsqueda en Tiempo Real</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { font-family: sans-serif; display: flex; flex-direction: column; align-items: center; margin-top: 50px; background-color: #f4f7f6; }
+        .container { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); width: 300px; }
+        input { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        ul { list-style: none; padding: 0; margin: 0; }
+        li { padding: 8px; border-bottom: 1px solid #eee; }
+        li:last-child { border-bottom: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Buscador de Tripulación</h2>
+        <input type="text" id="buscador" placeholder="Buscar nakama (Ej: Luffy, Nami, Zoro...)">
+        <ul id="lista-resultados"></ul>
+    </div>
+    
+    <a href="../index.html" style="margin-top: 20px;">Volver al índice</a>
+
+    <script src="js-ejercicio4.js"></script>
+</body>
+</html>

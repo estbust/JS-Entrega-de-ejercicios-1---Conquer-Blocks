@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3 - Lista Dinámica</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #f4f7f6;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .lista-container {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+
+        /* La zona de controles: Input y Botón */
+        .controles {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        #input-texto {
+            flex: 1; /* Para que ocupe todo el espacio disponible */
+            padding: 10px;
+            border: 2px solid #bdc3c7;
+            border-radius: 6px;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        #input-texto:focus {
+            border-color: #3498db;
+        }
+
+        #btn-agregar {
+            padding: 10px 20px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        #btn-agregar:hover {
+            background-color: #2980b9;
+        }
+
+        /* Estilos para nuestra futura lista */
+        #mi-lista {
+            list-style: none; /* Quitamos los puntos feos por defecto */
+            padding: 0;
+            margin: 0;
+        }
+
+        /* Así se verá cada elemento <li> que crearemos con JS */
+        .item-lista {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px;
+            background-color: #ecf0f1;
+            margin-bottom: 1rem;
+            border-radius: 6px;
+            border-left: 5px solid #3498db;
+            animation: aparecer 0.3s ease-out; /* Un toquecito de magia extra */
+        }
+
+
+        /* El botón de eliminar que irá dentro de cada <li> */
+        .btn-eliminar {
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            margin-left: 2rem;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            transition: background-color 0.3s;
+        }
+
+        .btn-eliminar:hover {
+            background-color: #c0392b;
+        }
+
+        /* Animación suave para cuando agreguemos items */
+        @keyframes aparecer {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .btn-volver {
+            margin-top: 20px;
+            text-decoration: none;
+            color: #7f8c8d;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="lista-container">
+        <h1>Mi lista Dinámica</h1>
+        
+        <div class="controles">
+            <input type="text" id="input-texto" placeholder="Ej: Comprar comida...">
+            <button id="btn-agregar">Agregar</button>
+        </div>
+
+        <ul id="mi-lista"></ul>
+    </div>
+
+    <a href="../index.html" class="btn-volver">← Volver al índice</a>
+
+    <script src="js-ejercicio3.js"></script>
+</body>
+</html>
